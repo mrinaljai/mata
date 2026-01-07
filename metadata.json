@@ -1,0 +1,8 @@
+
+{
+  "name": "MATA - Macheda Atish Traders Association",
+  "description": "Official digital presence of Macheda Atish Market, Rajasthan's largest construction and trading hub.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
